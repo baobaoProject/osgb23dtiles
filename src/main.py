@@ -31,7 +31,7 @@ def main():
         except Exception as e:
             print(f"Error converting {args.input} to {args.output}: {e}", file=sys.stderr)
             return 1
-    elif args.input_format == 'osgb_dir' and args.output_format == '3dtiles':
+    elif args.input_format == 'osgb' and args.output_format == '3dtiles':
         # OSGB目录转3D Tiles
         try:
             osgb_to_b3dm_3dtiles(args.input, args.output)
